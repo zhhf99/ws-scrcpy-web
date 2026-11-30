@@ -95,6 +95,6 @@ jobs:
         # — bare `# v4` would be a Dependabot blind spot for future major
         # bumps (v5+). Same SHA + version as our codeql.yml init + analyze
         # references after PR #27's v3→v4 bump.
-        uses: github/codeql-action/upload-sarif@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           sarif_file: results.sarif
