@@ -261,7 +261,7 @@ jobs:
       - name: Create versioned release
         # Runs before the state-file commit so release asset uploads are not
         # blocked by a git push race (main can move during the matrix run).
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           tag_name: node-pty-prebuilds-v${{ needs.precheck.outputs.node_pty_version }}
           name: "node-pty prebuilds v${{ needs.precheck.outputs.node_pty_version }}"
@@ -283,7 +283,7 @@ jobs:
             Hosts on either fall back to compile-at-install, or run with the shell modal disabled.
 
       - name: Update "latest" alias
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           tag_name: node-pty-prebuilds-latest
           name: "node-pty prebuilds (latest)"
